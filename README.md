@@ -85,11 +85,11 @@ Infrastructure & Cloud Engineer · Pune, India · ~5+ years in the industry
 
 ### 🌱 Latest projects
 
+- [rahuljangirworks/local-ai-stack](https://github.com/rahuljangirworks/local-ai-stack) - Private AI assistant with web browsing, search and project memory. Runs on a Windows PC with models on an on-demand Google Colab GPU.
 - [rahuljangirworks/quick-voice-notes-ai](https://github.com/rahuljangirworks/quick-voice-notes-ai) - A modern, minimalist voice notes application that lets you capture quick thoughts with your voice or by typing. Powered by Google Gemini AI for accurate speech-to-text transcription.
 - [rahuljangirworks/yocto-kirkstone](https://github.com/rahuljangirworks/yocto-kirkstone) - 
 - [rahuljangirworks/yocto-custom](https://github.com/rahuljangirworks/yocto-custom) - 
 - [rahuljangirworks/employee-Panel-ClickTake](https://github.com/rahuljangirworks/employee-Panel-ClickTake) - Employee Management System to work within our Next.js 16 environment, preserving all the core functionality while using our standard tech stack (Next.js 16, Tailwind CSS 4, shadcn/ui, Prisma/SQLite). Let me start building this comprehensive system.
-- [rahuljangirworks/Invoice-Generator](https://github.com/rahuljangirworks/Invoice-Generator) - 
 
 ### 🔨 Recent Pull Requests
 
@@ -98,8 +98,8 @@ Infrastructure & Cloud Engineer · Pune, India · ~5+ years in the industry
 
 ### ⭐ Recent Stars
 
+- [SickoZack/colab-ai-server](https://github.com/SickoZack/colab-ai-server) - Linux and Android app that runs AI on Google Colab GPUs: LLM chat, images and video, with models configured automatically
+- [rahuljangirworks/colab-ai-server](https://github.com/rahuljangirworks/colab-ai-server) - Linux and Android app that runs AI on Google Colab GPUs: LLM chat, images and video, with models configured automatically
 - [trailcurrentoss/TrailCurrentGodwit](https://github.com/trailcurrentoss/TrailCurrentGodwit) - The repository for source code, cad files and assets related to the Godwit module from TrailCurrent
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices
 - [JanaSundar/ovio](https://github.com/JanaSundar/ovio) - 
-- [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) - Chris Titus Tech&#39;s Windows Utility - Install Programs, Tweaks, Fixes, and Updates
