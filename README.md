@@ -98,7 +98,7 @@ Infrastructure & Cloud Engineer · Pune, India · ~5+ years in the industry
 
 ### ⭐ Recent Stars
 
-- [SickoZack/colab-ai-server](https://github.com/SickoZack/colab-ai-server) - Linux and Android app that runs AI on Google Colab GPUs: LLM chat, images and video, with models configured automatically
+- [SickoZack/colab-ai-server](https://github.com/SickoZack/colab-ai-server) - AI chat and agent for Windows, Linux and Android. Runs open models on your own Google Colab GPUs, or through API providers. The agent works on files, real browser, web search, commands, images and video, on the phone too. Chats, settings and memory synced across all your devices.
 - [rahuljangirworks/colab-ai-server](https://github.com/rahuljangirworks/colab-ai-server) - Linux and Android app that runs AI on Google Colab GPUs: LLM chat, images and video, with models configured automatically
 - [trailcurrentoss/TrailCurrentGodwit](https://github.com/trailcurrentoss/TrailCurrentGodwit) - The repository for source code, cad files and assets related to the Godwit module from TrailCurrent
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices
