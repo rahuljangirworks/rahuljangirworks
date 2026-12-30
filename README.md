@@ -79,6 +79,7 @@ Infrastructure & Cloud Engineer · Pune, India · ~5+ years in the industry
 
 ### 👷 Currently working on
 
+- [rahuljangirworks/background](https://github.com/rahuljangirworks/background) - nord-background
 - [rahuljangirworks/yocto-kirkstone](https://github.com/rahuljangirworks/yocto-kirkstone) - 
 - [rahuljangirworks/yocto-custom](https://github.com/rahuljangirworks/yocto-custom) - 
 - [rahuljangirworks/rahul-boilerplate](https://github.com/rahuljangirworks/rahul-boilerplate) - A production-ready full-stack boilerplate featuring React Router v7 (SSR), Better Auth, tRPC v11, Drizzle ORM (Turso), and Tailwind CSS v4.
