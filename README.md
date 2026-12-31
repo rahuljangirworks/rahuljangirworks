@@ -99,7 +99,7 @@ Infrastructure & Cloud Engineer · Pune, India · ~5+ years in the industry
 
 ### ⭐ Recent Stars
 
-- [SickoZack/daemon](https://github.com/SickoZack/daemon) - AI chat, an agent that works and a bot that is always there, for Windows, Linux and Android. Open models on your own Google Colab GPUs, or any API provider. Files, a real browser, web search, commands, pictures and videos, on the phone too. Chats, settings and memory are the same on all your devices.
+- [SickoZack/prometio](https://github.com/SickoZack/prometio) - Prometio — One clean, lightweight, beautifully designed Rust/Tauri app for Linux, Windows &amp; Android that simplifies Google Colab GPUs (llama.cpp, ComfyUI, Diffusers), any AI API or local server: chat, sandboxed AI agent, image/video studio, personal background bot, multi-device sync, and offline TinyASR voice dictation.
 - [rahuljangirworks/colab-ai-server](https://github.com/rahuljangirworks/colab-ai-server) - Linux and Android app that runs AI on Google Colab GPUs: LLM chat, images and video, with models configured automatically
 - [trailcurrentoss/TrailCurrentGodwit](https://github.com/trailcurrentoss/TrailCurrentGodwit) - The repository for source code, cad files and assets related to the Godwit module from TrailCurrent
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices
